@@ -1,0 +1,5 @@
+
+print("Hello Main")
+
+if __name__ == "__main__":
+    print("Inside Main file")

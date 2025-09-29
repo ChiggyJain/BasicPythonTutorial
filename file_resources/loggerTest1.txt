@@ -1,0 +1,18 @@
+09/06/2025 19:59:11:root:DEBUG:This is a debug messaging log:18493:1785
+09/06/2025 19:59:11:root:INFO:This is a info messaging log:18493:1786
+09/06/2025 19:59:11:root:WARNING:This is a warning messaging log:18493:1787
+09/06/2025 19:59:11:root:ERROR:This is a error messaging log:18493:1788
+09/06/2025 19:59:11:root:CRITICAL:This is a critical messaging log:18493:1789
+09/06/2025 19:59:11:root:ERROR:This is a exception messaging log:18493:1790
+NoneType: None
+09/06/2025 19:59:11:__main__:DEBUG:This is a debug messaging log:18493:1796
+09/06/2025 19:59:11:__main__:INFO:This is a info messaging log:18493:1797
+09/06/2025 19:59:11:mysql.connector:DEBUG:Building SSL context:18493:129
+09/06/2025 19:59:11:mysql.connector:DEBUG:Switching to SSL:18493:140
+09/06/2025 19:59:11:mysql.connector:DEBUG:SSL has been enabled:18493:143
+09/06/2025 19:59:11:mysql.connector:DEBUG:Starting authorization phase:18493:340
+09/06/2025 19:59:11:mysql.connector:DEBUG:The provided initial strategy is mysql_native_password:18493:354
+09/06/2025 19:59:11:mysql.connector:INFO:package: mysql.connector.plugins:18493:149
+09/06/2025 19:59:11:mysql.connector:INFO:plugin_name: mysql_native_password:18493:150
+09/06/2025 19:59:11:mysql.connector:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin:18493:154
+09/06/2025 19:59:11:mysql.connector:DEBUG:mysql_native_password completed succesfully:18493:278

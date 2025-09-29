@@ -1,0 +1,161 @@
+
+Python Core Tutorial =>
+https://www.youtube.com/playlist?list=PLI4OVrCFuY543naNBsCaRLrLSxI7MUOzZ
+https://realpython.com/search?kind=topic&order=newest
+
+Python Interview Questions =>
+https://www.youtube.com/playlist?list=PLI4OVrCFuY5725OhoRi-G2YwnjKXh7v0F	
+
+Python Quiz Questions =>
+https://pynative.com
+https://pynative.com/python-object-oriented-programming-oop-exercise/
+http://localhost:8888/notebooks/projwww%2FCJPersonal%2FLearning%2FPython%2FBasicPythonTutorial%2Fpython-solving-questions.ipynb
+
+
+Important-Points =>
+open source
+Easy to code syntax
+interpreted language
+python is compiler-interpreted language.
+no compiling code required, cross platform and can run on any OS system
+Module/Libray package
+Data science, Machine Learning, Sciencetific Computing
+high level language, general purpose, dynamically typed
+no pointer concept and auto memory mgmt
+General purpose language bcz its not specific one-domain.
+no need to specify data-types while declaring variable and its decide on run-time
+object orient language
+py helloworld.py
+run python program by IDLE, Python-Shell, Juypter, CMD
+IDLE [Integrated Development Learning Environment] and its install automatically
+IDE [Spyder, Pycharm]
+Jupter is web based IDE
+print is always end with new-line character
+continuation character(\) => 1+2+3\+4+5+6\+7+9+10
+Function (id()) always return memory address number if implementation in CPython.
+Python have different implementation like CPython, .netPython etc.
+In python every is object bcz its purely object oriented programing language
+Membership operator => in, not in
+Identity operator => is, is not
+Logical operator => and, or, not
+Precedence/Bodmas rule => 
+PEP8 => Guidelines for writing python code documentation
+python compiler is made in c language cCompiler
+Python interpreter read from left to right
+ASCII 8bits encoding system. Each characters represent numbers from 0+256 and convert into binary number
+1-Byte => 8Bits
+package => Collection of modules which is work together to provide certain functionality
+package => Its a folder and have init.py file and its denotes as a package folder
+libary => Its a collection of packages.
+PYTHONPATH Variable => We can multiple directory path
+How Python Search Module => Current Directory, PythonPath, Standard-Library, Sites-Packages.
+Comprehension means => Compact code and to reduce lines of code.
+Variable, Numbers, String, List, Pycharm editor tools,
+If-else, Operators(and, or, not)
+pip (Pip Install Packages)
+PiPy (The python Packages Index)
+pip install package-name/module-name
+pip uninstall package-name/module-name
+json.dumps => dumping string
+json.loads => loading string and output is dictory
+__name__ == "__main__"" => entry point
+
+pytest =>
+mark, category, decorator, setup-module, teardown-module, parameters, fixtures, parameterize
+ 
+Dobuts =>
+Iterator, Generators, decorators, multi-threading, multi-processing
+multi-processing-shared-date-array/value/queue
+queue-module
+lock
+pool map reduce
+
+test framework =>
+unittest
+nose
+pytest
+
+
+Jupyter Notebook opening command =>
+jupyter notebook
+
+Open python3.9 shell terminal =>
+python3.9
+
+sudo apt install python3.9 python3.9-idle
+
+Creatin Virtual-Env =>
+python3.9 -m venv virtual-env-testing1
+source virtual-env-testing1/bin/activate
+deactivate
+
+python3.9 -m pip install mysql-connector-python
+
+Installing Kernel =>
+python3.9 -m ipykernel install --user --name py39_numpy126 --display-name "Python 3.9 (NumPy 1.26)"
+python3.9 -m ipykernel install --user --name py39_numpy126 --display-name "Python 3.9"
+
+Python-Disadvantages =>
+1) Python is compiled-interpreted language
+2) Python evaluates data-types at run-time
+3) Garbage collection happens at run-time for efficient memory mgmt
+4) Not a good language for mobile-development
+5) Python uses more memory other than language bcz it is doing lot of work at run-time.
+6) There some limitation of PDBC in the front of JDBC/ODBC
+7) Lots of run-time error (as dynamically typed) hence application more require testing
+
+
+Numpy Tutorial =>
+https://www.tutorialspoint.com/numpy/
+Pending-For-Studying-Topics =>
+1) https://www.tutorialspoint.com/numpy/numpy_array_creation_routines.htm
+Functions Used for Creation of NumPy Arrays
+
+https://www.geeksforgeeks.org/numpy-tutorial/
+https://numpy.org/doc/stable/user/absolute_beginners.html
+https://numpy.org/doc/stable/user/basics.rec.html#field-titles
+
+https://www.tutorialspoint.com/numpy/numpy_array_from_existing_data.htm
+http://localhost:8888/notebooks/projwww/CJPersonal/LearningTech/Python/BasicPythonTutorial/practice-numpy.ipynb
+
+Dobuts =>
+rollaxis
+
+Numpy Quiz Questions =>
+https://github.com/rougier/numpy-100/blob/master/100_Numpy_exercises.md
+
+
+Algo and DSA Tutorial =>
+https://upskill.tutedude.com/course/lecture-dsawithpython
+https://www.youtube.com/watch?v=8dwjKE9GM30&list=PLQEaRBV9gAFsj0vi1VtpwqSeEfoIG_KSv&index=77
+https://leetcode.com/u/9t2JsRELJq/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
